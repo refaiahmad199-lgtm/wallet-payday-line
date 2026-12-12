@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Yesterday I was stuffed with a full paycheck; by 9:04 a.m. rent, his cousin's wedding envelope, and a $63 'small treat' that arrived as shoes had gutted me — I'm not a wallet now, I'm the receipt."
+TEXT = "Yesterday I bulged with a full paycheck; by 9:04 a.m. rent, his cousin's wedding envelope, and a $63 'small treat' that arrived as shoes had gutted me — I'm not a wallet now, I'm the receipt."
 
 
 def main():
